@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>GeoSurvey Pro</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/proj4js/2.8.0/proj4.js"></script>
+
+</head>
+
+<body>
+
+<h1>GeoSurvey Pro</h1>
+
+<h3>Survey Coordinate Processor</h3>
+
+<p style="color:green;font-weight:bold;">
+Developed by Surv. Seyi Abayomi
+</p>
+
+<br>
+
+<input type="file" id="excelFile" accept=".xlsx,.csv">
+
+<button onclick="loadExcel()">Upload Coordinate Excel</button>
+
+<button onclick="computeSurvey()">Compute Survey</button>
+
+<button onclick="exportCAD()">Export AutoCAD File</button>
+
+<br><br>
+
+<h2 id="areaResult"></h2>
+
+<table id="coordTable" border="1" style="margin:auto">
+
+<tr>
+
+<th>Point</th>
+<th>X</th>
+<th>Y</th>
+<th>Bearing</th>
+<th>Distance</th>
+
+</tr>
+
+</table>
+
+<br>
+
+<div id="map" style="height:400px;width:80%;margin:auto;"></div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
